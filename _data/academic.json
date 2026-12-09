@@ -8,6 +8,23 @@
     {
       "type": "preprint",
       "year": "2026",
+      "venue": "Zenodo",
+      "url": "https://doi.org/10.5281/zenodo.24999430",
+      "title": {
+        "en": "Half-Integral Multiflows for Complete Bipartite Metrics",
+        "zh": "完全二部图度量下的半整数多流"
+      },
+      "authors": "Zongpeng Li, **Sirui Liu**",
+      "role": "alphabetical",
+      "summary": {
+        "en": "We determine the smallest denominator needed for optimal multiflows weighted by complete bipartite metrics. When each terminal group has at least three vertices, the denominator is 2 for inner Eulerian networks and 4 for general integer capacities. The two-triangle case settles Karzanov’s 1990 half-integrality conjecture. We also give a deterministic strongly polynomial algorithm and verify the classification and the algorithm in Lean 4.",
+        "zh": "我们确定了完全二部图度量加权下最优多流所需的最小分母。当两组终端各至少有三个顶点时，内欧拉网络的最小分母为 2，一般整数容量网络为 4。双三角情形由此解决了 Karzanov 于 1990 年提出的半整数性猜想。我们还给出构造最优多流的确定性强多项式时间算法，并用 Lean 4 验证了分母分类以及算法的正确性与复杂度。"
+      },
+      "code": "https://github.com/rtyu-1/bipartite-metric-multiflows"
+    },
+    {
+      "type": "preprint",
+      "year": "2026",
       "venue": "arXiv:2611.29469",
       "url": "https://arxiv.org/abs/2611.29469",
       "title": {
@@ -177,7 +194,7 @@
     "updated": "Updated",
     "researchKicker": "RESEARCH",
     "researchTitle": "Publications & preprints",
-    "researchNote": "First or co-first author on 7 of 8 works.",
+    "researchNote": "First or co-first author on 7 of 9 works.",
     "groups": [
       {
         "key": "preprint",
@@ -191,7 +208,8 @@
     "roles": {
       "first": "First author",
       "cofirst": "Co-first author",
-      "second": "Second author"
+      "second": "Second author",
+      "alphabetical": "Authors listed alphabetically"
     },
     "alphabetical": "Authors listed alphabetically",
     "paper": "Read paper",
@@ -300,7 +318,7 @@
     "updated": "更新于",
     "researchKicker": "研究成果",
     "researchTitle": "论文与预印本",
-    "researchNote": "8 项成果，其中 7 项为第一作者或共同第一作者。",
+    "researchNote": "9 项成果，其中 7 项为第一作者或共同第一作者。",
     "groups": [
       {
         "key": "preprint",
@@ -314,7 +332,8 @@
     "roles": {
       "first": "第一作者",
       "cofirst": "共同第一作者",
-      "second": "第二作者"
+      "second": "第二作者",
+      "alphabetical": "按姓氏字母序署名"
     },
     "alphabetical": "作者按字母顺序排列",
     "paper": "阅读论文",
