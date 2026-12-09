@@ -57,9 +57,9 @@
       "code": "https://github.com/rtyu-1/coded-sorting-lean"
     },
     {
-      "type": "preprint",
-      "year": "2026",
-      "venue": "arXiv:2608.06070",
+      "type": "conference",
+      "year": "2027",
+      "venue": "IEEE INFOCOM",
       "id": "LoWz-04AAAAJ:TQgYirikUcIC",
       "url": "https://arxiv.org/abs/2608.06070",
       "title": {
@@ -69,8 +69,8 @@
       "authors": "**Sirui Liu**, Li Que, Zongpeng Li, Baochun Li",
       "role": "first",
       "summary": {
-        "en": "We develop a unified metric framework for comparing network coding and routing, proving their equivalence for new classes of undirected networks.",
-        "zh": "我们建立了比较网络编码与路由的统一度量框架，并在若干新的无向网络类别中证明二者等价。"
+        "en": "Accepted at IEEE INFOCOM 2027. We develop a unified metric framework for comparing network coding and routing, proving their equivalence for new classes of undirected networks.",
+        "zh": "已被 IEEE INFOCOM 2027 录用。我们建立了比较网络编码与路由的统一度量框架，并在若干新的无向网络类别中证明二者等价。"
       },
       "citations": 4
     },
