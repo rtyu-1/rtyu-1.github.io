@@ -17,8 +17,8 @@
       "authors": "Zongpeng Li, **Sirui Liu**",
       "role": "cofirst",
       "summary": {
-        "en": "We determine the fractionality of maximum multiflows weighted by complete bipartite metrics. When each terminal group has at least three vertices, the fractionality is 2 if the incident edge capacities sum to an even number at every nonterminal and 4 for general integer capacities. The two-triangle case settles Karzanov’s 1990 half-integrality conjecture. We also give a deterministic strongly polynomial algorithm and verify the classification and the algorithm in Lean 4.",
-        "zh": "我们研究以完全二部图度量为终端对权重的最大多流问题的分数性（fractionality）。当两组终端各至少有三个顶点时，若每个非终端顶点的关联边容量之和均为偶数，分数性为 2；对一般整数容量，分数性为 4。由此，我们证明了 Karzanov 于 1990 年针对双三角给定需求多流问题提出的半整数性猜想。我们还给出构造最优多流的确定性强多项式时间算法，并用 Lean 4 验证了分数性分类以及算法的正确性与复杂度。"
+        "en": "We determine the fractionality of maximum multiflows weighted by complete bipartite metrics. When each terminal group has at least three vertices, the fractionality is 2 if the incident edge capacities sum to an even number at every nonterminal and 4 for general integer capacities. This settles Karzanov’s 1990 half-integrality conjecture for prescribed demands on $K_3+K_3$. We also give a deterministic strongly polynomial algorithm and verify the classification and the algorithm in Lean 4.",
+        "zh": "我们研究以完全二部图度量为终端对权重的最大多流问题的分数性（fractionality）。当两组终端各至少有三个顶点时，若每个非终端顶点的关联边容量之和均为偶数，分数性为 2；对一般整数容量，分数性为 4。由此，我们证明了 Karzanov 于 1990 年提出的半整数性猜想：当需求图为 $K_3+K_3$ 且满足欧拉条件时，任何可行的给定需求都可由半整数多流实现。我们还给出构造最优多流的确定性强多项式时间算法，并用 Lean 4 验证了分数性分类以及算法的正确性与复杂度。"
       },
       "code": "https://github.com/rtyu-1/bipartite-metric-multiflows"
     },
@@ -287,7 +287,7 @@
     "overviewTitle": "Research overview",
     "overviewParagraphs": [
       "My research studies the coding advantage of network coding over fractional routing in undirected multiple-unicast networks. To characterize regimes with no coding advantage, I work along two directions.",
-      "In <strong>discrete topology</strong>, I use demand reductions and metrics beyond cut metrics to identify graph and demand structures where routing achieves the same rates as coding; under pairwise destination max-flow conditions, I further show that multiple-unicast feasibility coincides with single-sink routability, yielding a maximum-flow feasibility algorithm and a proof of the Langberg–Médard conjecture. We also study the maximum multiflow problem with terminal-pair weights given by a complete bipartite metric. When each terminal group has at least three vertices, the fractionality is 2 if the incident edge capacities sum to an even number at every nonterminal, and 4 for arbitrary integer capacities. This settles Karzanov’s 1990 half-integrality conjecture for prescribed demands on two disjoint triangles.",
+      "In <strong>discrete topology</strong>, I use demand reductions and metrics beyond cut metrics to identify graph and demand structures where routing achieves the same rates as coding; under pairwise destination max-flow conditions, I further show that multiple-unicast feasibility coincides with single-sink routability, yielding a maximum-flow feasibility algorithm and a proof of the Langberg–Médard conjecture. We also study the maximum multiflow problem with terminal-pair weights given by a complete bipartite metric. When each terminal group has at least three vertices, the fractionality is 2 if the incident edge capacities sum to an even number at every nonterminal, and 4 for arbitrary integer capacities. This settles Karzanov’s 1990 half-integrality conjecture for prescribed demands on $K_3+K_3$.",
       "In <strong>continuous geometry</strong>, I study space information flow and show that coding offers no advantage over routing in $\\ell_p^n$ spaces for $1 \\le p \\le 2$. Where coding does outperform routing, I construct almost-isometric embeddings of graphs into smooth closed surfaces in $\\mathbb{R}^3$ to transfer coding advantages from graphs to surfaces, establishing unbounded coding advantage across surfaces alongside an $O(\\log(g+2))$ upper bound on the coding advantage in terms of genus $g$ for both graphs and surfaces. Finally, I turn coding advantages into algorithmic speedups, such as reducing block transfers in external-memory integer sorting."
     ],
     "leanCode": "Lean 4 verification code"
@@ -413,7 +413,7 @@
     "overviewTitle": "研究概览",
     "overviewParagraphs": [
       "我的研究关注无向多单播网络中网络编码相对于分数路由的编码优势。为刻画不存在编码优势的情形，我从两个方向展开研究。",
-      "在<strong>离散拓扑</strong>方面，我利用需求归约和超越割度量的工具，识别路由能够达到与编码相同速率的图结构和需求结构；在目的节点两两之间满足最大流条件时，我进一步证明多单播可行性等价于单汇可路由性，由此得到基于最大流的可行性判定算法，并证明 Langberg–Médard 猜想。我们还研究以完全二部图度量为终端对权重的最大多流问题的分数性（fractionality）。当两组终端各至少有三个顶点时，若每个非终端顶点的关联边容量之和均为偶数，分数性为 2；对一般整数容量，分数性为 4。由此，我们证明了 Karzanov 于 1990 年针对双三角给定需求多流问题提出的半整数性猜想。",
+      "在<strong>离散拓扑</strong>方面，我利用需求归约和超越割度量的工具，识别路由能够达到与编码相同速率的图结构和需求结构；在目的节点两两之间满足最大流条件时，我进一步证明多单播可行性等价于单汇可路由性，由此得到基于最大流的可行性判定算法，并证明 Langberg–Médard 猜想。我们还研究以完全二部图度量为终端对权重的最大多流问题的分数性（fractionality）。当两组终端各至少有三个顶点时，若每个非终端顶点的关联边容量之和均为偶数，分数性为 2；对一般整数容量，分数性为 4。由此，我们证明了 Karzanov 于 1990 年提出的半整数性猜想：当需求图为 $K_3+K_3$ 且满足欧拉条件时，任何可行的给定需求都可由半整数多流实现。",
       "在<strong>连续几何</strong>方面，我研究空间信息流，并证明在 $1 \\le p \\le 2$ 的 $\\ell_p^n$ 空间中，编码相对于路由没有优势。在编码确实优于路由的情形下，我构造图到 $\\mathbb{R}^3$ 中光滑闭曲面的近等距嵌入，将编码优势从图推广至曲面，证明曲面上的编码优势可以无界，同时给出图和曲面上编码优势关于亏格 $g$ 的 $O(\\log(g+2))$ 上界。最后，我将编码优势转化为算法加速，例如减少外存整数排序中的块传输次数。"
     ],
     "leanCode": "Lean 4 验证代码",
