@@ -81,7 +81,7 @@
             <a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer">{{ text.paper }} <span aria-hidden="true">↗</span></a>
             {% if paper.preprint %}<a href="{{ paper.preprint }}" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>{% endif %}
             {% if paper.code %}<a href="{{ paper.code }}" target="_blank" rel="noopener noreferrer">{{ text.leanCode }} <span aria-hidden="true">↗</span></a>{% endif %}
-            {% if paper.id %}
+            {% if paper.id or paper.citations %}
             <span class="show_paper_citations" data="{{ paper.id }}">{% if lang == 'zh' %}引用：{% else %}Citations: {% endif %}{{ paper.citations }}</span>
             {% endif %}
           </div>
