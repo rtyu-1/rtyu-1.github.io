@@ -8,6 +8,22 @@
     {
       "type": "preprint",
       "year": "2026",
+      "venue": "hexagon:2612.03864v1",
+      "url": "https://hexagonmath.org/2612.03864v1",
+      "title": {
+        "en": "A Transcript Inequality and a Contraction Bound for Undirected Multiple-Unicast Networks",
+        "zh": "无向多单播网络的通信记录不等式与收缩界"
+      },
+      "authors": "**Sirui Liu**, Zongpeng Li, Baochun Li",
+      "role": "first",
+      "summary": {
+        "en": "We derive two lower bounds on communication cost: one uses the order of transmissions, and the other combines bounds for smaller networks obtained by merging nodes. Together they show that coding and fractional routing have identical capacity regions in undirected multiple-unicast networks with at most eight coding nodes and arbitrarily many forwarding nodes. We formalize both bounds and the eight-node result in Lean 4.",
+        "zh": "我们用两种方法给出通信成本的下界：一是利用消息的传输顺序，二是合并节点，将所得较小网络的下界组合起来。由此证明，在编码节点不超过八个、转发节点数不限的无向多单播网络中，编码与分数路由的容量区域相同。我们用 Lean 4 形式化验证了这两个下界及其关于八个编码节点的结论。"
+      }
+    },
+    {
+      "type": "preprint",
+      "year": "2026",
       "venue": "Zenodo",
       "url": "https://doi.org/10.5281/zenodo.24999430",
       "title": {
@@ -194,7 +210,7 @@
     "updated": "Updated",
     "researchKicker": "RESEARCH",
     "researchTitle": "Publications & preprints",
-    "researchNote": "First or co-first author on 8 of 9 works.",
+    "researchNote": "First or co-first author on 9 of 10 works.",
     "groups": [
       {
         "key": "preprint",
@@ -320,7 +336,7 @@
     "updated": "更新于",
     "researchKicker": "研究成果",
     "researchTitle": "论文与预印本",
-    "researchNote": "9 项成果，其中 8 项为第一作者或共同第一作者。",
+    "researchNote": "10 项成果，其中 9 项为第一作者或共同第一作者。",
     "groups": [
       {
         "key": "preprint",
