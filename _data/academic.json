@@ -40,8 +40,8 @@
     {
       "type": "preprint",
       "year": "2026",
-      "venue": "Zenodo",
-      "url": "https://doi.org/10.5281/zenodo.24999430",
+      "venue": "hexagon:2612.04213v1",
+      "url": "https://hexagonmath.org/2612.04213v1",
       "title": {
         "en": "Half-Integral Multiflows for Complete Bipartite Metrics",
         "zh": "完全二部图度量下的半整数多流"
