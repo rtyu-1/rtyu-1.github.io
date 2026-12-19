@@ -8,6 +8,22 @@
     {
       "type": "preprint",
       "year": "2026",
+      "venue": "hexagon:2612.04200v1",
+      "url": "https://hexagonmath.org/2612.04200v1",
+      "title": {
+        "en": "A Graph Minor Characterization of Coding Advantage in Undirected Multiple-Unicast Networks",
+        "zh": "无向多单播网络中编码优势的图子式刻画"
+      },
+      "authors": "**Sirui Liu**, Zongpeng Li, Baochun Li",
+      "role": "first",
+      "summary": {
+        "en": "We show that every finite simple undirected graph admitting a coding advantage contains $K_{3,3}-e$ as a minor. A coding advantage on a minor also lifts to the original graph. Consequently, finitely many excluded minors characterize the graphs on which fractional routing is always optimal. Together with a planar counterexample, this implies the existence of a deterministic linear-time recognition algorithm.",
+        "zh": "我们证明，凡是存在编码优势的有限简单无向图，都含有 $K_{3,3}-e$ 作为子式；若某个子式存在编码优势，则原图也存在编码优势。因此，分数路由始终最优的图可由有限个禁用子式刻画。结合一个平面图反例，我们进一步证明，存在确定性线性时间算法，可判定给定图是否允许编码优势。"
+      }
+    },
+    {
+      "type": "preprint",
+      "year": "2026",
       "venue": "hexagon:2612.03864v1",
       "url": "https://hexagonmath.org/2612.03864v1",
       "title": {
@@ -210,7 +226,7 @@
     "updated": "Updated",
     "researchKicker": "RESEARCH",
     "researchTitle": "Publications & preprints",
-    "researchNote": "First or co-first author on 9 of 10 works.",
+    "researchNote": "First or co-first author on 10 of 11 works.",
     "groups": [
       {
         "key": "preprint",
@@ -336,7 +352,7 @@
     "updated": "更新于",
     "researchKicker": "研究成果",
     "researchTitle": "论文与预印本",
-    "researchNote": "10 项成果，其中 9 项为第一作者或共同第一作者。",
+    "researchNote": "11 项成果，其中 10 项为第一作者或共同第一作者。",
     "groups": [
       {
         "key": "preprint",
